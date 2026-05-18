@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "3350949288",
+    "firebase_url": "https://agenda-grilden-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "agenda-grilden",
+    "storage_bucket": "agenda-grilden.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3350949288:android:0315fba686b594bed0819d",
+        "android_client_info": {
+          "package_name": "com.laurensia.grilden"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3350949288-jmri9heutlosj2d7h4erjda2l2pu9ntq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAyx7dPlELwcnSmDx2Rc_gJ-AU2FmORe4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3350949288-jmri9heutlosj2d7h4erjda2l2pu9ntq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
